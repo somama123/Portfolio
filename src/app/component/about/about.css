@@ -1,0 +1,51 @@
+.about{
+  padding:100px 10% ;
+  background: #0f172a; 
+}
+.section-title{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.section-title span{
+    color: #38bdf8;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+.section-title h2{
+    color: white;
+    font-size: 42px;
+    margin: 10px;
+}
+.line{
+    height: 4px;
+    width: 80px;
+    background:#38bdf8;
+    margin: auto;
+    border-radius: 10px;
+}
+.about-card{
+    max-width:850px;
+    margin: auto;
+    padding: 45px;
+    background:black;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow:0 20px 40px rgba(0,0,0,0.3) ;
+    transition: 0.4s;
+}
+.about-card:hover{
+    transform:translateY(-10px);
+}
+.about-card h3{
+color: white;
+font-size: 32px;
+}
+.about-card h4{
+    color: #38bdf8;
+    font-size: 20px;
+}
+.about-card p{
+    color:#cbd5e1;
+    font-size: 17px;
+    line-height:1.8
+}

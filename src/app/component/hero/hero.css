@@ -1,0 +1,141 @@
+/* ================= HERO SECTION ================= */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    gap: 60px;
+
+    background:
+        radial-gradient(circle at top left, #c4b5fd, transparent 40%),
+        radial-gradient(circle at bottom right, #93c5fd, transparent 40%),
+        #f8fafc;
+}
+
+/* ================= LEFT CONTENT ================= */
+
+.content {
+    flex: 1;
+    animation: slideUp 1.2s ease-out;
+}
+
+.content h1 {
+    font-size: 60px;
+    color: #334155;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.content h1 span {
+    background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.content h2 {
+    font-size: 34px;
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 20px;
+    color: #64748b;
+    line-height: 1.8;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+/* ================= BUTTON ================= */
+
+.content button {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.content button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+}
+
+.content a {
+    text-decoration: none;
+}
+
+/* ================= RIGHT IMAGE ================= */
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 430px;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    transition: 0.4s ease;
+}
+
+.hero-image img:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes slideUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 120px 8% 60px;
+    }
+
+    .content p {
+        margin: 0 auto 30px;
+    }
+
+    .hero-image {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        width: 300px;
+        height: 300px;
+    }
+
+    .content h1 {
+        font-size: 48px;
+    }
+
+    .content h2 {
+        font-size: 28px;
+    }
+}

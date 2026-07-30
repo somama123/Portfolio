@@ -1,0 +1,46 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: #111;
+    color: white;
+}
+ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+li{
+    cursor: pointer;
+
+}
+li:hover{
+    color:#00ffff;;
+}
+.logo {
+
+    font-size: 32px;
+    font-weight: bold;
+
+    background: linear-gradient(
+        90deg,
+        #00ffff,
+        #ff00ff,
+        #ffff00
+    );
+
+    -webkit-background-clip: text;
+    color: transparent;
+
+}
+.logo:hover {
+
+    text-shadow:
+    0 0 10px #00ffff,
+    0 0 20px #ff00ff;
+
+    transform: scale(1.1);
+
+    transition:0.3s;
+
+}
