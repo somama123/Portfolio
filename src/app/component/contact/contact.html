@@ -8,40 +8,30 @@
 
         <!-- Left Side -->
 
-        <div class="contact-info">
+        <div class="info">
 
-            <h2>Let's Connect</h2>
-
-            <p>
-                I am open to discussing new opportunities,
-                projects and collaborations.
-            </p>
-
-
-            <div class="info">
-
-                <p>
-                    📧 Email:
-                    <span>
-                        saiaparna237@gmail.com
-                    </span>
-                </p>
+    <p>
+        📧 Email:
+        <span>
+            <a href="mailto:saiaparna237@gmail.com">
+                saiaparna237@gmail.com
+            </a>
+        </span>
+    </p>
 
 
-                
+    <p>
+        🐙 GitHub:
+        <span>
+            <a href="https://github.com/somama123/" 
+               target="_blank"
+               rel="noopener noreferrer">
+                https://github.com/somama123/
+            </a>
+        </span>
+    </p>
 
-
-                <p>
-                    🐙 GitHub:
-                    <span>
-                       https://github.com/somama123/
-                    </span>
-                </p>
-
-            </div>
-
-
-        </div>
+</div>
 
 
 
@@ -51,19 +41,19 @@
         <div class="contact-form">
 
 
-            <input type="text" placeholder="Your Name">
+            <input type="text" placeholder="Your Name"  [(ngModel)]="name">
 
 
-            <input type="email" placeholder="Your Email">
+            <input type="email" placeholder="Your Email" [(ngModel)]="email">
 
 
-            <input type="text" placeholder="Subject">
+            <input type="text" placeholder="Subject" [(ngModel)]="subject">
 
 
-            <textarea placeholder="Your Message"></textarea>
+            <textarea placeholder="Your Message" [(ngModel)]="message"></textarea>
 
 
-            <button>
+            <button (click)="sendmessage()">
                 Send Message
             </button>
 

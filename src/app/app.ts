@@ -8,10 +8,11 @@ import { Projects } from './component/projects/projects';
 import { Contact } from './component/contact/contact';
 import { Footer } from './component/footer/footer';
 import { Hero } from './component/hero/hero';
+import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,Navbar,About,Skills,Projects,Contact,Footer,Hero],
+  imports: [RouterOutlet,Navbar,About,Skills,Projects,Contact,Footer,Hero,FormsModule],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

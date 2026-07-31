@@ -190,3 +190,15 @@
 
 
 }
+.info a {
+    text-decoration: none;
+    color: #7c3aed;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+
+.info a:hover {
+    color: #ec4899;
+    text-decoration: underline;
+}
